@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f6f7fa;
+  --color-surface: #ffffff;
+  --color-ink: #131b33;
+  --color-muted: #5b6478;
+  --color-accent: #14b8a6;
+  --color-accent-deep: #0b7a6f;
+  --color-line: #e4e7ee;
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  background-color: var(--color-canvas);
+}
+
+@keyframes bracket-pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.bracket-pulse {
+  animation: bracket-pulse 2.4s ease-in-out infinite;
+}
